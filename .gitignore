@@ -1,0 +1,22 @@
+# 证书与密钥本体：不入库（仅本机 F:\Certs 保留）
+llsmat.com/
+android/
+electron/
+
+# 兜底：任何目录下的密钥/证书文件都不入库
+*.key
+*.pem
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.cer
+*.crt
+*.csr
+*.cnf
+*.der
+
+# 脚本验证用的临时产物
+*.log
+*.tmp
+__pycache__/
